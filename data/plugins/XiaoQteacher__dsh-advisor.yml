@@ -1,0 +1,6 @@
+url: https://github.com/XiaoQteacher/dsh-advisor
+name: XiaoQteacher/dsh-advisor
+category: agi
+description:
+  en: 'Forwards the whole session transcript to a separately routed reviewer model through a zero-parameter consult_advisor tool and returns text advice; timeouts, auth failures and empty replies become structured results that never block the main loop.'
+  zh: '通过零参数 consult_advisor 工具把整段会话转录交给独立路由的评审模型并返回文字建议；超时、鉴权失败、空回复等一律返回结构化结果，绝不阻断主循环。'
